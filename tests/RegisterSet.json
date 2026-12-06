@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "Register",
+  "Description": "Register allocation benchmark graphs (real-world, known chromatic numbers)",
+  "N": 14,
+  "TestRepeat": 3,
+  "TimeLimit": 300
+}}

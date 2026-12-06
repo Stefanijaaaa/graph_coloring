@@ -1,0 +1,14 @@
+Type1:fpsol2.i.1:fpsol2.i.1.col
+Type1:fpsol2.i.2:fpsol2.i.2.col
+Type1:fpsol2.i.3:fpsol2.i.3.col
+Type1:inithx.i.1:inithx.i.1.col
+Type1:inithx.i.2:inithx.i.2.col
+Type1:inithx.i.3:inithx.i.3.col
+Type1:mulsol.i.1:mulsol.i.1.col
+Type1:mulsol.i.2:mulsol.i.2.col
+Type1:mulsol.i.3:mulsol.i.3.col
+Type1:mulsol.i.4:mulsol.i.4.col
+Type1:mulsol.i.5:mulsol.i.5.col
+Type1:zeroin.i.1:zeroin.i.1.col
+Type1:zeroin.i.2:zeroin.i.2.col
+Type1:zeroin.i.3:zeroin.i.3.col

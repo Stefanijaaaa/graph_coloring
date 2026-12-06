@@ -1,0 +1,5 @@
+{"Algorithm":"RLF","Testset":"MycielSet","TID":"myciel3","N":11,"TC_PROPS":{"Filename":"myciel3.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787595758071,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":80}
+{"Algorithm":"RLF","Testset":"MycielSet","TID":"myciel4","N":23,"TC_PROPS":{"Filename":"myciel4.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787595758398,"Pass":"DONE","NumColors":5,"IsValid":"OK","Tavg":136}
+{"Algorithm":"RLF","Testset":"MycielSet","TID":"myciel5","N":47,"TC_PROPS":{"Filename":"myciel5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787595758718,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":337}
+{"Algorithm":"RLF","Testset":"MycielSet","TID":"myciel6","N":95,"TC_PROPS":{"Filename":"myciel6.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787595759039,"Pass":"DONE","NumColors":7,"IsValid":"OK","Tavg":1098}
+{"Algorithm":"RLF","Testset":"MycielSet","TID":"myciel7","N":191,"TC_PROPS":{"Filename":"myciel7.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787595759360,"Pass":"DONE","NumColors":8,"IsValid":"OK","Tavg":3665}

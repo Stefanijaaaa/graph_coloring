@@ -1,0 +1,5 @@
+{"Algorithm":"Greedy","Testset":"MycielSet","TID":"myciel3","N":11,"TC_PROPS":{"Filename":"myciel3.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202529636,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":62}
+{"Algorithm":"Greedy","Testset":"MycielSet","TID":"myciel4","N":23,"TC_PROPS":{"Filename":"myciel4.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202529952,"Pass":"DONE","NumColors":5,"IsValid":"OK","Tavg":70}
+{"Algorithm":"Greedy","Testset":"MycielSet","TID":"myciel5","N":47,"TC_PROPS":{"Filename":"myciel5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202530266,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":123}
+{"Algorithm":"Greedy","Testset":"MycielSet","TID":"myciel6","N":95,"TC_PROPS":{"Filename":"myciel6.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202530584,"Pass":"DONE","NumColors":7,"IsValid":"OK","Tavg":288}
+{"Algorithm":"Greedy","Testset":"MycielSet","TID":"myciel7","N":191,"TC_PROPS":{"Filename":"myciel7.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202530907,"Pass":"DONE","NumColors":8,"IsValid":"OK","Tavg":832}

@@ -1,0 +1,41 @@
+{"TestCase": {
+  "InputParameters": ["N", "P"],
+  "Parameters": [
+    {
+      "Name": "N",
+      "Description": "Number of vertices",
+      "Type": "int",
+      "Meta": {"Min": "1", "Max": "200000", "Step": "1", "Default": "10"}
+    },
+    {
+      "Name": "P",
+      "Description": "Edge density",
+      "Type": "double",
+      "Meta": {"Min": "0.0", "Max": "1.0", "Step": "0.0001", "Default": "0.5"}
+    },
+    {
+      "Name": "SEED",
+      "Description": "Random seed",
+      "Type": "int",
+      "Meta": {"Min": "1", "Max": "1000000", "Step": "1", "Default": "3"}
+    },
+    {
+      "Name": "Filename",
+      "Description": "DIMACS .col file name",
+      "Type": "string",
+      "Meta": {"Default": ""}
+    }
+  ],
+  "Generators": [
+    {
+      "Type": "Type0",
+      "Description": "Random Erdos-Renyi graph",
+      "GeneratingParameters": ["N", "P", "SEED"]
+    },
+    {
+      "Type": "Type1",
+      "Description": "DIMACS file reader",
+      "GeneratingParameters": ["Filename"]
+    }
+  ]
+}}

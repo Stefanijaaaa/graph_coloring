@@ -1,0 +1,21 @@
+{"Result": {
+  "IndicatorsOrder": ["NumColors", "IsValid", "Tavg"],
+  "Indicators": [
+    {
+      "Name": "NumColors",
+      "Description": "Number of colors used",
+      "Type": "int"
+    },
+    {
+      "Name": "IsValid",
+      "Description": "Whether the coloring is valid",
+      "Type": "string"
+    },
+    {
+      "Name": "Tavg",
+      "Description": "Average execution time",
+      "Type": "timer",
+      "Meta": {"ID": 0, "STAT": "AVG"}
+    }
+  ]
+}}

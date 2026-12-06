@@ -1,0 +1,5 @@
+{"Algorithm":"Dummy","Testset":"MycielSet","TID":"myciel3","N":11,"TC_PROPS":{"Filename":"myciel3.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202527753,"Pass":"DONE","NumColors":1,"IsValid":"NOK","Tavg":51}
+{"Algorithm":"Dummy","Testset":"MycielSet","TID":"myciel4","N":23,"TC_PROPS":{"Filename":"myciel4.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202528079,"Pass":"DONE","NumColors":1,"IsValid":"NOK","Tavg":56}
+{"Algorithm":"Dummy","Testset":"MycielSet","TID":"myciel5","N":47,"TC_PROPS":{"Filename":"myciel5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202528398,"Pass":"DONE","NumColors":1,"IsValid":"NOK","Tavg":59}
+{"Algorithm":"Dummy","Testset":"MycielSet","TID":"myciel6","N":95,"TC_PROPS":{"Filename":"myciel6.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202528718,"Pass":"DONE","NumColors":1,"IsValid":"NOK","Tavg":74}
+{"Algorithm":"Dummy","Testset":"MycielSet","TID":"myciel7","N":191,"TC_PROPS":{"Filename":"myciel7.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202529045,"Pass":"DONE","NumColors":1,"IsValid":"NOK","Tavg":59}

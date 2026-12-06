@@ -1,0 +1,1 @@
+{"Algorithm":"Greedy","Testset":"HugeTest","TID":"n10000p0001","N":10000,"P":0.0,"TC_PROPS":{"Type":"Type0"},"Comp":"<_unknown_>","When":1787597961056,"Pass":"DONE","NumColors":1,"IsValid":"OK","Tavg":107561}

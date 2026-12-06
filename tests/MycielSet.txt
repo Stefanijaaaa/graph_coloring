@@ -1,0 +1,5 @@
+Type1:myciel3:myciel3.col
+Type1:myciel4:myciel4.col
+Type1:myciel5:myciel5.col
+Type1:myciel6:myciel6.col
+Type1:myciel7:myciel7.col

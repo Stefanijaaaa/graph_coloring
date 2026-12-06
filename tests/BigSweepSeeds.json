@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "BigSweepSeeds",
+  "Description": "Random graphs n=100-1000, p=0.1-0.9, 10 seeds each for averaging",
+  "N": 350,
+  "TestRepeat": 5,
+  "TimeLimit": 300
+}}

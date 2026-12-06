@@ -1,0 +1,7 @@
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n50","N":50,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033100517,"Pass":"DONE","NumColors":10,"IsValid":"OK","Tavg":509,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n100","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033100880,"Pass":"DONE","NumColors":17,"IsValid":"OK","Tavg":1704,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n150","N":150,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033101203,"Pass":"DONE","NumColors":25,"IsValid":"OK","Tavg":4304,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n200","N":200,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033101526,"Pass":"DONE","NumColors":31,"IsValid":"OK","Tavg":4667,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n300","N":300,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033101855,"Pass":"DONE","NumColors":44,"IsValid":"OK","Tavg":7140,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n400","N":400,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033102184,"Pass":"DONE","NumColors":55,"IsValid":"OK","Tavg":12041,"TaskID":8}
+{"Algorithm":"DSATUR","Testset":"SizeSweep","TID":"n500","N":500,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033102509,"Pass":"DONE","NumColors":64,"IsValid":"OK","Tavg":15957,"TaskID":8}

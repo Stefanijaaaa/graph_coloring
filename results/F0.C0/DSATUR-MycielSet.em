@@ -1,0 +1,5 @@
+{"Algorithm":"DSATUR","Testset":"MycielSet","TID":"myciel3","N":11,"TC_PROPS":{"Filename":"myciel3.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202533204,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":83}
+{"Algorithm":"DSATUR","Testset":"MycielSet","TID":"myciel4","N":23,"TC_PROPS":{"Filename":"myciel4.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202533516,"Pass":"DONE","NumColors":5,"IsValid":"OK","Tavg":146}
+{"Algorithm":"DSATUR","Testset":"MycielSet","TID":"myciel5","N":47,"TC_PROPS":{"Filename":"myciel5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202533829,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":367}
+{"Algorithm":"DSATUR","Testset":"MycielSet","TID":"myciel6","N":95,"TC_PROPS":{"Filename":"myciel6.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202534143,"Pass":"DONE","NumColors":7,"IsValid":"OK","Tavg":1114}
+{"Algorithm":"DSATUR","Testset":"MycielSet","TID":"myciel7","N":191,"TC_PROPS":{"Filename":"myciel7.col","Type":"Type1"},"Comp":"<_unknown_>","When":1786202534459,"Pass":"DONE","NumColors":8,"IsValid":"OK","Tavg":3381}

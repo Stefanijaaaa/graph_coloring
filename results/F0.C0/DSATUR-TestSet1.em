@@ -1,0 +1,3 @@
+{"Algorithm":"DSATUR","Testset":"TestSet1","TID":"small","N":5,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033114047,"Pass":"DONE","NumColors":2,"IsValid":"OK","Tavg":66,"TaskID":11}
+{"Algorithm":"DSATUR","Testset":"TestSet1","TID":"medium","N":10,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033114317,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":99,"TaskID":11}
+{"Algorithm":"DSATUR","Testset":"TestSet1","TID":"larger","N":20,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033114638,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":134,"TaskID":11}

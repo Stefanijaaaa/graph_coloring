@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "July 2026",
+  "ShortName": "DIMACS",
+  "Description": "DIMACS benchmark graphs with known chromatic numbers",
+  "N": 11,
+  "TestRepeat": 1,
+  "TimeLimit": 60
+}}

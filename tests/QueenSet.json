@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "Queen",
+  "Description": "Queen benchmark graphs",
+  "N": 7,
+  "TestRepeat": 5,
+  "TimeLimit": 60
+}}

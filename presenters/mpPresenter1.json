@@ -1,0 +1,30 @@
+{"Presenter": {
+  "Name": "mpPresenter1",
+  "Author": "",
+  "Date": "07/29/2026, 21:17",
+  "eid": "e_WSBi7ejdsGhJ",
+  "Title": "New presenter",
+  "ShortTitle": "newPresenter",
+  "Description": "",
+  "Query": {
+    "Algorithms": [
+      "Greedy",
+      "WelshPowell",
+      "DSATUR",
+      "RLF"
+    ],
+    "ComputerID": [],
+    "Count": true,
+    "Filter": [],
+    "GroupBy": ["N"],
+    "Indicators": null,
+    "Parameters": [
+      "N",
+      "P"
+    ],
+    "SortBy": null,
+    "TestSets": ["HugeSweep"]
+  },
+  "Layout": [],
+  "LastModified": 1786033599
+}}

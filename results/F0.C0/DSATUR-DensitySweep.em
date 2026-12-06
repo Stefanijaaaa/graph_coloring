@@ -1,0 +1,9 @@
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p10","N":200,"P":0.1,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033120738,"Pass":"DONE","NumColors":8,"IsValid":"OK","Tavg":3308,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p20","N":200,"P":0.2,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033121106,"Pass":"DONE","NumColors":14,"IsValid":"OK","Tavg":3738,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p30","N":200,"P":0.3,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033121431,"Pass":"DONE","NumColors":18,"IsValid":"OK","Tavg":3953,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p40","N":200,"P":0.4,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033121754,"Pass":"DONE","NumColors":25,"IsValid":"OK","Tavg":4469,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p50","N":200,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033122074,"Pass":"DONE","NumColors":31,"IsValid":"OK","Tavg":4976,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p60","N":200,"P":0.6,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033122395,"Pass":"DONE","NumColors":39,"IsValid":"OK","Tavg":4632,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p70","N":200,"P":0.7,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033122714,"Pass":"DONE","NumColors":46,"IsValid":"OK","Tavg":5600,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p80","N":200,"P":0.8,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033123032,"Pass":"DONE","NumColors":54,"IsValid":"OK","Tavg":4679,"TaskID":13}
+{"Algorithm":"DSATUR","Testset":"DensitySweep","TID":"p90","N":200,"P":0.9,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033123350,"Pass":"DONE","NumColors":75,"IsValid":"OK","Tavg":4538,"TaskID":13}

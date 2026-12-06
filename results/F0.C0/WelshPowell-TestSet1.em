@@ -1,0 +1,3 @@
+{"Algorithm":"WelshPowell","Testset":"TestSet1","TID":"small","N":5,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033091103,"Pass":"DONE","NumColors":2,"IsValid":"OK","Tavg":69,"TaskID":5}
+{"Algorithm":"WelshPowell","Testset":"TestSet1","TID":"medium","N":10,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033091364,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":73,"TaskID":5}
+{"Algorithm":"WelshPowell","Testset":"TestSet1","TID":"larger","N":20,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033091581,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":104,"TaskID":5}

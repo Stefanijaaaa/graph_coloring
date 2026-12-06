@@ -1,0 +1,8 @@
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC125.1","N":125,"TC_PROPS":{"Filename":"DSJC125.1.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599815662,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":1696}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC125.5","N":125,"TC_PROPS":{"Filename":"DSJC125.5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599815977,"Pass":"DONE","NumColors":21,"IsValid":"OK","Tavg":5287}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC250.1","N":250,"TC_PROPS":{"Filename":"DSJC250.1.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599816293,"Pass":"DONE","NumColors":10,"IsValid":"OK","Tavg":6475}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC250.5","N":250,"TC_PROPS":{"Filename":"DSJC250.5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599816725,"Pass":"DONE","NumColors":35,"IsValid":"OK","Tavg":19930}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC500.1","N":500,"TC_PROPS":{"Filename":"DSJC500.1.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599817153,"Pass":"DONE","NumColors":15,"IsValid":"OK","Tavg":15500}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC500.5","N":500,"TC_PROPS":{"Filename":"DSJC500.5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599817837,"Pass":"DONE","NumColors":61,"IsValid":"OK","Tavg":104960}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC1000.1","N":1000,"TC_PROPS":{"Filename":"DSJC1000.1.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599818503,"Pass":"DONE","NumColors":24,"IsValid":"OK","Tavg":78050}
+{"Algorithm":"RLF","Testset":"DSJCSet","TID":"DSJC1000.5","N":1000,"TC_PROPS":{"Filename":"DSJC1000.5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787599820848,"Pass":"DONE","NumColors":109,"IsValid":"OK","Tavg":594565}

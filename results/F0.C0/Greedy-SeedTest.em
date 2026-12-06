@@ -1,0 +1,3 @@
+{"Algorithm":"Greedy","Testset":"SeedTest","TID":"n100p50s1","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"<_unknown_>","When":1787494404559,"Pass":"DONE","NumColors":21,"IsValid":"OK","Tavg":475}
+{"Algorithm":"Greedy","Testset":"SeedTest","TID":"n100p50s2","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"<_unknown_>","When":1787494404785,"Pass":"DONE","NumColors":22,"IsValid":"OK","Tavg":454}
+{"Algorithm":"Greedy","Testset":"SeedTest","TID":"n100p50s3","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"<_unknown_>","When":1787494405103,"Pass":"DONE","NumColors":21,"IsValid":"OK","Tavg":462}

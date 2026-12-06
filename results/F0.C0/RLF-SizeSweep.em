@@ -1,0 +1,7 @@
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n50","N":50,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033132312,"Pass":"DONE","NumColors":10,"IsValid":"OK","Tavg":780,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n100","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033132677,"Pass":"DONE","NumColors":16,"IsValid":"OK","Tavg":3835,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n150","N":150,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033133005,"Pass":"DONE","NumColors":23,"IsValid":"OK","Tavg":7093,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n200","N":200,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033133330,"Pass":"DONE","NumColors":30,"IsValid":"OK","Tavg":12910,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n300","N":300,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033133663,"Pass":"DONE","NumColors":40,"IsValid":"OK","Tavg":35050,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n400","N":400,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033133991,"Pass":"DONE","NumColors":50,"IsValid":"OK","Tavg":62739,"TaskID":16}
+{"Algorithm":"RLF","Testset":"SizeSweep","TID":"n500","N":500,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033134419,"Pass":"DONE","NumColors":62,"IsValid":"OK","Tavg":120003,"TaskID":16}

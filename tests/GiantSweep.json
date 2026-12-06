@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "GiantSweep",
+  "Description": "Large sparse graphs 1k-35k, p=0.01 and 0.1, 3 seeds, runtime scaling",
+  "N": 90,
+  "TestRepeat": 5,
+  "TimeLimit": 1200
+}}

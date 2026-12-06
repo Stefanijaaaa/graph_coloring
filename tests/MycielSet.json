@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "Mycielski",
+  "Description": "Mycielski benchmark graphs",
+  "N": 5,
+  "TestRepeat": 5,
+  "TimeLimit": 60
+}}

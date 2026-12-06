@@ -1,0 +1,9 @@
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p10","N":200,"P":0.1,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033086742,"Pass":"DONE","NumColors":10,"IsValid":"OK","Tavg":900,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p20","N":200,"P":0.2,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033087110,"Pass":"DONE","NumColors":17,"IsValid":"OK","Tavg":1174,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p30","N":200,"P":0.3,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033087433,"Pass":"DONE","NumColors":24,"IsValid":"OK","Tavg":1360,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p40","N":200,"P":0.4,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033087754,"Pass":"DONE","NumColors":28,"IsValid":"OK","Tavg":1510,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p50","N":200,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033088075,"Pass":"DONE","NumColors":34,"IsValid":"OK","Tavg":1628,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p60","N":200,"P":0.6,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033088395,"Pass":"DONE","NumColors":44,"IsValid":"OK","Tavg":1603,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p70","N":200,"P":0.7,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033088714,"Pass":"DONE","NumColors":55,"IsValid":"OK","Tavg":1601,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p80","N":200,"P":0.8,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033089033,"Pass":"DONE","NumColors":62,"IsValid":"OK","Tavg":1602,"TaskID":4}
+{"Algorithm":"Greedy","Testset":"DensitySweep","TID":"p90","N":200,"P":0.9,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033089354,"Pass":"DONE","NumColors":80,"IsValid":"OK","Tavg":1583,"TaskID":4}

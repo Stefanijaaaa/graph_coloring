@@ -1,0 +1,9 @@
+{"TestSet": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "Real",
+  "Description": "Real-world sparse graphs from SNAP (collaboration, internet, peer-to-peer)",
+  "N": 9,
+  "TestRepeat": 1,
+  "TimeLimit": 600
+}}

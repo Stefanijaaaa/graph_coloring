@@ -1,0 +1,9 @@
+Type1:ca-GrQc:ca-GrQc.col
+Type1:ca-HepTh:ca-HepTh.col
+Type1:ca-HepPh:ca-HepPh.col
+Type1:ca-CondMat:ca-CondMat.col
+Type1:ca-AstroPh:ca-AstroPh.col
+Type1:as20000102:as20000102.col
+Type1:oregon1:oregon1.col
+Type1:p2p-Gnutella04:p2p-Gnutella04.col
+Type1:p2p-Gnutella24:p2p-Gnutella24.col

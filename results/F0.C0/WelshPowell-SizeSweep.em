@@ -1,0 +1,7 @@
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n50","N":50,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033083104,"Pass":"DONE","NumColors":12,"IsValid":"OK","Tavg":335,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n100","N":100,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033083369,"Pass":"DONE","NumColors":20,"IsValid":"OK","Tavg":1148,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n150","N":150,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033083691,"Pass":"DONE","NumColors":26,"IsValid":"OK","Tavg":2475,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n200","N":200,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033084015,"Pass":"DONE","NumColors":33,"IsValid":"OK","Tavg":4353,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n300","N":300,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033084347,"Pass":"DONE","NumColors":46,"IsValid":"OK","Tavg":6615,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n400","N":400,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033084672,"Pass":"DONE","NumColors":55,"IsValid":"OK","Tavg":7032,"TaskID":3}
+{"Algorithm":"WelshPowell","Testset":"SizeSweep","TID":"n500","N":500,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033084999,"Pass":"DONE","NumColors":69,"IsValid":"OK","Tavg":10134,"TaskID":3}

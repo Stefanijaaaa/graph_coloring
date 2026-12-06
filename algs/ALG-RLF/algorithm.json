@@ -1,0 +1,7 @@
+{"Algorithm": {
+  "Author": "Stefanija",
+  "Date": "August 2026",
+  "ShortName": "RLF",
+  "Description": "Recursive Largest First: builds one color class at a time",
+  "Language": "Java"
+}}

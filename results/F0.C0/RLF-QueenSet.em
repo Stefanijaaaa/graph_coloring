@@ -1,0 +1,7 @@
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen5_5","N":25,"TC_PROPS":{"Filename":"queen5_5.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594726319,"Pass":"DONE","NumColors":5,"IsValid":"OK","Tavg":393}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen6_6","N":36,"TC_PROPS":{"Filename":"queen6_6.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594726654,"Pass":"DONE","NumColors":8,"IsValid":"OK","Tavg":651}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen7_7","N":49,"TC_PROPS":{"Filename":"queen7_7.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594726973,"Pass":"DONE","NumColors":9,"IsValid":"OK","Tavg":1165}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen8_8","N":64,"TC_PROPS":{"Filename":"queen8_8.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594727293,"Pass":"DONE","NumColors":11,"IsValid":"OK","Tavg":1839}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen9_9","N":81,"TC_PROPS":{"Filename":"queen9_9.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594727619,"Pass":"DONE","NumColors":12,"IsValid":"OK","Tavg":2310}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen11_11","N":121,"TC_PROPS":{"Filename":"queen11_11.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594727946,"Pass":"DONE","NumColors":14,"IsValid":"OK","Tavg":4792}
+{"Algorithm":"RLF","Testset":"QueenSet","TID":"queen13_13","N":169,"TC_PROPS":{"Filename":"queen13_13.col","Type":"Type1"},"Comp":"<_unknown_>","When":1787594728389,"Pass":"DONE","NumColors":16,"IsValid":"OK","Tavg":8995}

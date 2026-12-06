@@ -1,0 +1,3 @@
+{"Algorithm":"Greedy","Testset":"TestSet1","TID":"small","N":5,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033098304,"Pass":"DONE","NumColors":2,"IsValid":"OK","Tavg":56,"TaskID":7}
+{"Algorithm":"Greedy","Testset":"TestSet1","TID":"medium","N":10,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033098567,"Pass":"DONE","NumColors":4,"IsValid":"OK","Tavg":59,"TaskID":7}
+{"Algorithm":"Greedy","Testset":"TestSet1","TID":"larger","N":20,"P":0.5,"TC_PROPS":{"Type":"Type0"},"Comp":"F0.C0","When":1786033098787,"Pass":"DONE","NumColors":6,"IsValid":"OK","Tavg":82,"TaskID":7}

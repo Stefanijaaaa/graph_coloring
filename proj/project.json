@@ -1,0 +1,26 @@
+{"Project": {
+  "Name": "GraphColoring",
+  "eid": "e?",
+  "LastModified": 1740137909,
+  "ShortTitle": "Graph Coloring",
+  "Description": "Comparison of algorithms for graph coloring problem",
+  "Author": "Stefanija",
+  "Date": "07, 2026",
+  "Algorithms": [
+    "Dummy",
+    "Greedy",
+    "WelshPowell",
+    "DSATUR",
+    "RLF"
+  ],
+  "TestSets": ["RealSet", "TestSet1", "SizeSweep", "DimacsSet", "DensitySweep", "BigSweep", "MycielSet", "QueenSet", "LeightonSet", "SeedTest", "HugeTest", "HugeSweep", "BigSweepSeeds", "GiantSweep", "DSJCSet", "RegisterSet"],
+  "Tags": [
+    "graph",
+    "coloring"
+  ],
+  "ProjectJARs": [],
+  "EMExecFamily": "F0",
+  "CNTExecFamily": "",
+  "ProjPresenters": ["mpPresenter1"],
+  "AlgPresenters": []
+}}

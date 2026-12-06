@@ -1,0 +1,7 @@
+Type1:queen5_5:queen5_5.col
+Type1:queen6_6:queen6_6.col
+Type1:queen7_7:queen7_7.col
+Type1:queen8_8:queen8_8.col
+Type1:queen9_9:queen9_9.col
+Type1:queen11_11:queen11_11.col
+Type1:queen13_13:queen13_13.col
